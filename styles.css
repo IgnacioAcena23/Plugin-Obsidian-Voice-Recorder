@@ -1,0 +1,106 @@
+/* Estado activo del micrófono en la barra lateral */
+.grabadora-ribbon-activa {
+	color: #ff4d4f !important;
+	animation: pulso-grabacion 1.5s infinite;
+}
+
+.grabadora-ribbon-pausada {
+	color: #faad14 !important;
+}
+
+@keyframes pulso-grabacion {
+	0% { opacity: 1; }
+	50% { opacity: 0.5; }
+	100% { opacity: 1; }
+}
+
+/* Panel flotante lateral (Popover) */
+.grabadora-popover {
+	position: fixed;
+	z-index: 9999;
+	background-color: var(--background-primary-alt, #1e1e1e);
+	border: 1px solid var(--background-modifier-border, #363636);
+	border-radius: 8px;
+	padding: 10px 14px 8px 14px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	user-select: none;
+}
+
+/* Flechita apuntando hacia el ícono del micrófono */
+.grabadora-popover::before {
+	content: "";
+	position: absolute;
+	left: -7px;
+	top: 50%;
+	transform: translateY(-50%);
+	border-width: 7px 7px 7px 0;
+	border-style: solid;
+	border-color: transparent var(--background-modifier-border, #363636) transparent transparent;
+}
+
+.grabadora-popover::after {
+	content: "";
+	position: absolute;
+	left: -6px;
+	top: 50%;
+	transform: translateY(-50%);
+	border-width: 6px 6px 6px 0;
+	border-style: solid;
+	border-color: transparent var(--background-primary-alt, #1e1e1e) transparent transparent;
+}
+
+/* Fila superior de botones */
+.grabadora-controles {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.grabadora-btn {
+	background: transparent;
+	border: none;
+	color: var(--text-normal, #ffffff);
+	cursor: pointer;
+	padding: 4px;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.grabadora-btn:hover {
+	background-color: var(--background-modifier-hover, rgba(255, 255, 255, 0.1));
+	transform: scale(1.08);
+}
+
+.grabadora-btn-descartar:hover {
+	color: #ff4d4f;
+}
+
+/* Cronómetro inferior */
+.grabadora-timer {
+	font-family: var(--font-monospace, monospace);
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 1px;
+	color: var(--text-normal, #ffffff);
+}
+
+/* Ajustes para los Modales */
+.grabadora-modal-input {
+	width: 100%;
+	margin: 12px 0 18px 0;
+	padding: 8px 10px;
+	font-size: 14px;
+}
+
+.grabadora-modal-botones {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+}

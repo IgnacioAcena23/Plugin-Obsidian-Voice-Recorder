@@ -1,0 +1,9 @@
+{
+	"id": "grabadora-avanzada",
+	"name": "Grabadora Avanzada",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Grabadora de audio con cronómetro en vivo, pausa/reanudación, descartar y guardado personalizado en la carpeta Grabaciones.",
+	"author": "Custom",
+	"isDesktopOnly": true
+}
